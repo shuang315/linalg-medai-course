@@ -1,0 +1,25 @@
+{
+  "name": "线性代数 × 医学 AI — 双端离线交互课件",
+  "short_name": "线代×医学AI",
+  "description": "面向生医工的纯本地离线交互式线性代数与医学 AI 课件（6 大核心模块 + 真实数值线代引擎）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#3448c5",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
